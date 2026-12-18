@@ -1,1 +1,1 @@
-# Projeto 2D — Joints e Effectors (Godot 4.x)
+# Projeto 2D — Joints e Effectors
